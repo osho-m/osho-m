@@ -1,0 +1,14 @@
+# Open-source contribution index
+
+The following merged pull requests are the external contributions highlighted in the profile. Each link leads to the original review and change history.
+
+| Project | Contribution | Pull request |
+| --- | --- | --- |
+| loophalt | Added a guard against a static-scanner flag combination that could silently write an incomplete baseline | [#520](https://github.com/loophalt/loophalt/pull/520) |
+| dbt-plan | Added tests for the documented sample commands so examples are exercised by the test suite | [#385](https://github.com/PresentJay/dbt-plan/pull/385) |
+| filesonar | Added tests for rejected configuration values in a local file-search tool with an MCP server | [#26](https://github.com/yacbln/filesonar/pull/26) |
+| filesonar | Added standard-library indexing support for saved e-mail in `.eml` and `.mbox` formats | [#31](https://github.com/yacbln/filesonar/pull/31) |
+| filesonar | Stopped large `.mbox` processing after the index chunk budget is reached | [#33](https://github.com/yacbln/filesonar/pull/33) |
+| ai-microcore | Fixed stale bad LLM replies remaining in the file cache after a JSON-parse retry | [#230](https://github.com/Nayjest/ai-microcore/pull/230) |
+
+These changes span safety checks, example verification, configuration validation, file ingestion, and cache correctness.
