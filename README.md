@@ -17,12 +17,7 @@ The first three run live, have CI on every change, and document their own limits
 | [FinSight AI](https://github.com/osho-m/finsight-ai) | Point-in-time BUY / HOLD / SELL calls from SEC filings, prices, news and cited 10-K passages | 14-year backtest that reports no edge, calibrated confidence, [live demo](https://huggingface.co/spaces/oshom/finsight-ai) |
 | [AI Knowledge Inbox](https://github.com/osho-m/ai-knowledge-inbox) | Small, production-shaped RAG app: save notes or pages, ask questions, see the retrieved sources | TypeScript, Node |
 
-## Profile references
-
-- [Project map](docs/project-map.md): routes into the featured repositories and demos
-- [Open-source contribution index](docs/open-source-contributions.md): merged pull requests in external projects
-- [Experience highlights](docs/experience-highlights.md): public work summary and reported outcomes
-- [Technical profile](docs/technical-profile.md): technologies and certifications grouped by role
+[Projects and demos](docs/project-map.md) · [Merged pull requests](docs/open-source-contributions.md) · [Work experience](docs/experience-highlights.md) · [Skills and certifications](docs/technical-profile.md)
 
 ## Open source
 
