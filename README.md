@@ -1,6 +1,6 @@
 # Osho Muralidaran
 
-AI Engineer in Chennai, India. I build production LLM systems: the gateways they run behind, the evaluation that keeps them honest, and the retrieval and agents on top.
+GenAI / LLM Engineer in Chennai, India. I build production LLM systems: the gateways they run behind, the evaluation that keeps them honest, and the retrieval and agents on top.
 
 Previously AI Engineer at Tech Mahindra (Nov 2023 to Sep 2026). Open to GenAI, Agentic AI, RAG and Forward Deployed Engineer roles.
 
