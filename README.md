@@ -8,11 +8,11 @@ Previously AI Engineer at Tech Mahindra (Nov 2023 to Sep 2026). Open to GenAI, A
 
 ## Selected work
 
-Each of these runs live, has CI on every change, and documents its own limits.
+The first three run live, have CI on every change, and document their own limits.
 
 | Project | What it does | Proof |
 | --- | --- | --- |
-| [Self-Healing LLM Gateway](https://github.com/osho-m/self-healing-llm-gateway) | Per-team rate limits and dollar budgets in Redis, retries, circuit breakers and failover across three open-source models | 2.5 to 4.7 ms p99 overhead, 117 tests, [live demo](https://huggingface.co/spaces/oshom/self-healing-llm-gateway) |
+| [Self-Healing LLM Gateway](https://github.com/osho-m/self-healing-llm-gateway) | Per-team rate limits and dollar budgets in Redis, retries, circuit breakers and failover across three open-source models | 2.5 to 4.7 ms p99 overhead, 120 tests, [live demo](https://huggingface.co/spaces/oshom/self-healing-llm-gateway) |
 | [eval-miner](https://github.com/osho-m/eval-miner) | Turns production LLM logs into a labeled, versioned eval dataset; confidence-routed auto-labels, human review queue, regression gate | 336 test cases from 14 simulated nights, [live demo](https://huggingface.co/spaces/oshom/eval-miner) |
 | [FinSight AI](https://github.com/osho-m/finsight-ai) | Point-in-time BUY / HOLD / SELL calls from SEC filings, prices, news and cited 10-K passages | 14-year backtest that reports no edge, calibrated confidence, [live demo](https://huggingface.co/spaces/oshom/finsight-ai) |
 | [AI Knowledge Inbox](https://github.com/osho-m/ai-knowledge-inbox) | Small, production-shaped RAG app: save notes or pages, ask questions, see the retrieved sources | TypeScript, Node |
