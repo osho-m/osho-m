@@ -16,8 +16,6 @@ The first three run live, have CI on every change, and document their own limits
 | [eval-miner](https://github.com/osho-m/eval-miner) | Turns production LLM logs into a labeled, versioned eval dataset; confidence-routed auto-labels, human review queue, regression gate | 336 test cases from 14 simulated nights, [live demo](https://huggingface.co/spaces/oshom/eval-miner) |
 | [FinSight AI](https://github.com/osho-m/finsight-ai) | Point-in-time BUY / HOLD / SELL calls from SEC filings, prices, news and cited 10-K passages | 14-year backtest that reports no edge, calibrated confidence, [live demo](https://huggingface.co/spaces/oshom/finsight-ai) |
 | [AI Knowledge Inbox](https://github.com/osho-m/ai-knowledge-inbox) | Small, production-shaped RAG app: save notes or pages, ask questions, see the retrieved sources | TypeScript, Node |
-| [Pitwall Analytics](https://github.com/osho-m/pitwall-analytics) | F1 race-winner prediction, championship forecast, driver clustering and a RAG assistant | scikit-learn, pandas |
-| [Crude Intelligence](https://github.com/osho-m/Crude-Intelligence) | Oil-market scenario simulation with LSTM, Monte Carlo and a RAG dashboard | TensorFlow, Plotly |
 
 ## At work
 
