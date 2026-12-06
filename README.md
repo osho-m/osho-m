@@ -17,6 +17,18 @@ The first three run live, have CI on every change, and document their own limits
 | [FinSight AI](https://github.com/osho-m/finsight-ai) | Point-in-time BUY / HOLD / SELL calls from SEC filings, prices, news and cited 10-K passages | 14-year backtest that reports no edge, calibrated confidence, [live demo](https://huggingface.co/spaces/oshom/finsight-ai) |
 | [AI Knowledge Inbox](https://github.com/osho-m/ai-knowledge-inbox) | Small, production-shaped RAG app: save notes or pages, ask questions, see the retrieved sources | TypeScript, Node |
 
+## Open source
+
+Pull requests to other people's projects. Merged ones first.
+
+| Project | Change | Status |
+| --- | --- | --- |
+| [loophalt](https://github.com/loophalt/loophalt/pull/520) | Static security scanner: refuse a flag combination that silently wrote an incomplete baseline | Merged |
+| [dbt-plan](https://github.com/PresentJay/dbt-plan/pull/385) | Tests that run the documented sample commands, so the doc examples cannot go stale | Merged |
+| [filesonar](https://github.com/yacbln/filesonar/pull/26) | Tests for rejected config values in a local file-search tool with an MCP server | Merged |
+| [filesonar](https://github.com/yacbln/filesonar/pull/31) | Index saved e-mail (`.eml`, `.mbox`) with the standard library only | Open, approved by review |
+| [ai-microcore](https://github.com/Nayjest/ai-microcore/pull/230) | After a JSON-parse retry, a bad LLM reply stayed in the file cache | Open |
+
 ## At work
 
 - Multi-agent RAG platform (LangGraph, Claude) over 50K+ documents: escalations down 38%, handling time from 14 to 4 minutes
