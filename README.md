@@ -26,7 +26,7 @@ Pull requests to other people's projects. Merged ones first.
 | [loophalt](https://github.com/loophalt/loophalt/pull/520) | Static security scanner: refuse a flag combination that silently wrote an incomplete baseline | Merged |
 | [dbt-plan](https://github.com/PresentJay/dbt-plan/pull/385) | Tests that run the documented sample commands, so the doc examples cannot go stale | Merged |
 | [filesonar](https://github.com/yacbln/filesonar/pull/26) | Tests for rejected config values in a local file-search tool with an MCP server | Merged |
-| [filesonar](https://github.com/yacbln/filesonar/pull/31) | Index saved e-mail (`.eml`, `.mbox`) with the standard library only | Open, approved by review |
+| [filesonar](https://github.com/yacbln/filesonar/pull/31) | Index saved e-mail (`.eml`, `.mbox`) with the standard library only | Merged |
 | [ai-microcore](https://github.com/Nayjest/ai-microcore/pull/230) | After a JSON-parse retry, a bad LLM reply stayed in the file cache | Open |
 
 ## At work
