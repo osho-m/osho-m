@@ -4,7 +4,7 @@ GenAI / LLM Engineer in Chennai, India. I build production LLM systems: the gate
 
 Previously AI Engineer at Tech Mahindra (Nov 2023 to Sep 2026). Open to GenAI, Agentic AI, RAG and Forward Deployed Engineer roles.
 
-**Portfolio:** [osho-m.github.io](https://osho-m.github.io)
+**Portfolio:** [osho-m.vercel.app](https://osho-m.vercel.app)
 
 ## Selected work
 
@@ -44,4 +44,4 @@ Microsoft Certified: Azure AI Engineer Associate. AWS Certified Cloud Practition
 
 ## Contact
 
-[Portfolio](https://osho-m.github.io) · [LinkedIn](https://www.linkedin.com/in/osho-m/) · [Hugging Face](https://huggingface.co/oshom) · [Kaggle](https://www.kaggle.com/oshomuralidaran) · oshomuralidaran@gmail.com
+[Portfolio](https://osho-m.vercel.app) · [LinkedIn](https://www.linkedin.com/in/osho-m/) · [Hugging Face](https://huggingface.co/oshom) · [Kaggle](https://www.kaggle.com/oshomuralidaran) · oshomuralidaran@gmail.com
