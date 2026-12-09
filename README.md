@@ -28,7 +28,7 @@ Pull requests to other people's projects. Merged ones first.
 | [filesonar](https://github.com/yacbln/filesonar/pull/26) | Tests for rejected config values in a local file-search tool with an MCP server | Merged |
 | [filesonar](https://github.com/yacbln/filesonar/pull/31) | Index saved e-mail (`.eml`, `.mbox`) with the standard library only | Merged |
 | [filesonar](https://github.com/yacbln/filesonar/pull/33) | Stop reading a large `.mbox` once the index chunk budget is full | Merged |
-| [ai-microcore](https://github.com/Nayjest/ai-microcore/pull/230) | After a JSON-parse retry, a bad LLM reply stayed in the file cache | Open |
+| [ai-microcore](https://github.com/Nayjest/ai-microcore/pull/230) | After a JSON-parse retry, a bad LLM reply stayed in the file cache | Merged |
 
 ## At work
 
