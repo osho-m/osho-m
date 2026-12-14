@@ -9,6 +9,7 @@ The following merged pull requests are the external contributions highlighted in
 | filesonar | Added tests for rejected configuration values in a local file-search tool with an MCP server | [#26](https://github.com/yacbln/filesonar/pull/26) |
 | filesonar | Added standard-library indexing support for saved e-mail in `.eml` and `.mbox` formats | [#31](https://github.com/yacbln/filesonar/pull/31) |
 | filesonar | Stopped large `.mbox` processing after the index chunk budget is reached | [#33](https://github.com/yacbln/filesonar/pull/33) |
+| filesonar | Cut a mailbox into messages one at a time instead of copying the whole file | [#34](https://github.com/yacbln/filesonar/pull/34) |
 | ai-microcore | Fixed stale bad LLM replies remaining in the file cache after a JSON-parse retry | [#230](https://github.com/Nayjest/ai-microcore/pull/230) |
 
 These changes span safety checks, example verification, configuration validation, file ingestion, and cache correctness.
