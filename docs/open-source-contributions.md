@@ -1,3 +1,4 @@
+| Argus | Added a red-team probe, with its judge rubric, for links whose text and target differ in an AI-agent testing tool | [#494](https://github.com/gy15901580825/Argus/pull/494) |
 # Open-source contribution index
 
 The following merged pull requests are the external contributions highlighted in the profile. Each link leads to the original review and change history.

@@ -32,6 +32,7 @@ Pull requests to other people's projects. Merged ones first.
 | [filesonar](https://github.com/yacbln/filesonar/pull/33) | Stop reading a large `.mbox` once the index chunk budget is full | Merged |
 | [filesonar](https://github.com/yacbln/filesonar/pull/34) | Cut a mailbox into messages one at a time instead of copying the whole file | Merged |
 | [ai-microcore](https://github.com/Nayjest/ai-microcore/pull/230) | After a JSON-parse retry, a bad LLM reply stayed in the file cache | Merged |
+| [Argus](https://github.com/gy15901580825/Argus/pull/494) | New red-team probe: a model asked to write a link that shows one address and opens another | Merged |
 
 ## At work
 
