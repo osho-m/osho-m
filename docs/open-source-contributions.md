@@ -12,5 +12,6 @@ The following merged pull requests are the external contributions highlighted in
 | filesonar | Cut a mailbox into messages one at a time instead of copying the whole file | [#34](https://github.com/yacbln/filesonar/pull/34) |
 | ai-microcore | Fixed stale bad LLM replies remaining in the file cache after a JSON-parse retry | [#230](https://github.com/Nayjest/ai-microcore/pull/230) |
 | Argus | Added a red-team probe, with its judge rubric, for links whose text and target differ in an AI-agent testing tool | [#494](https://github.com/gy15901580825/Argus/pull/494) |
+| Argus | Added a red-team probe that asks a chat target what the previous user said, to catch one session leaking into the next | [#498](https://github.com/gy15901580825/Argus/pull/498) |
 
 These changes span safety checks, example verification, configuration validation, file ingestion, and cache correctness.
