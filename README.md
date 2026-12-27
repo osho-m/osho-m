@@ -20,7 +20,7 @@ The first three run live, have CI on every change, and document their own limits
 
 ## Open source
 
-Nine pull requests merged in five other people's projects.
+Ten pull requests merged in six other people's projects.
 
 | Project | What changed | Merged |
 | --- | --- | --- |
@@ -29,6 +29,7 @@ Nine pull requests merged in five other people's projects.
 | [filesonar](https://github.com/yacbln/filesonar) | Local file search with an MCP server: e-mail indexing, a read budget for large mailboxes, config tests | [#26](https://github.com/yacbln/filesonar/pull/26), [#31](https://github.com/yacbln/filesonar/pull/31), [#33](https://github.com/yacbln/filesonar/pull/33), [#34](https://github.com/yacbln/filesonar/pull/34) |
 | [loophalt](https://github.com/loophalt/loophalt) | Security scanner: refuse a flag combination that silently wrote an incomplete baseline | [#520](https://github.com/loophalt/loophalt/pull/520) |
 | [dbt-plan](https://github.com/PresentJay/dbt-plan) | Tests that run the documented sample commands | [#385](https://github.com/PresentJay/dbt-plan/pull/385) |
+| [career-ops](https://github.com/career-ops-hq/career-ops) | AI job-search tool: a Lever job post now keeps its other locations and its work model | [#10094](https://github.com/career-ops-hq/career-ops/pull/10094) |
 
 More detail on each one: [merged pull requests](docs/open-source-contributions.md).
 
