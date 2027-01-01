@@ -4,7 +4,7 @@ GenAI / LLM Engineer in Chennai, India. I build production LLM systems: the gate
 
 Previously ML Engineer, then AI Engineer, at Tech Mahindra (Nov 2023 to Sep 2026). Since Sep 2026 I've been working independently on open-source LLM projects. Open to GenAI, Agentic AI, RAG and Forward Deployed Engineer roles.
 
-[Portfolio](https://osho-m.vercel.app) · [Email](mailto:oshomuralidaran@gmail.com) · [LinkedIn](https://www.linkedin.com/in/osho-m/)
+[Portfolio](https://osho-m.vercel.app) · [Resume](https://osho-m.vercel.app/Osho_Muralidaran_GenAI_Engineer.pdf) · [Email](mailto:oshomuralidaran@gmail.com) · [LinkedIn](https://www.linkedin.com/in/osho-m/)
 
 ![Gateway demo showing a failed primary request served by the fallback model](https://raw.githubusercontent.com/osho-m/self-healing-llm-gateway/main/docs/images/failover-demo.gif)
 
