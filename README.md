@@ -20,7 +20,7 @@ The first three run live, have CI on every change, and document their own limits
 
 ## Open source
 
-Ten pull requests merged in six other people's projects.
+Thirteen pull requests merged in six other people's projects.
 
 | Project | What changed | Merged |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Ten pull requests merged in six other people's projects.
 | [filesonar](https://github.com/yacbln/filesonar) | Local file search with an MCP server: e-mail indexing, a read budget for large mailboxes, config tests | [#26](https://github.com/yacbln/filesonar/pull/26), [#31](https://github.com/yacbln/filesonar/pull/31), [#33](https://github.com/yacbln/filesonar/pull/33), [#34](https://github.com/yacbln/filesonar/pull/34) |
 | [loophalt](https://github.com/loophalt/loophalt) | Security scanner: refuse a flag combination that silently wrote an incomplete baseline | [#520](https://github.com/loophalt/loophalt/pull/520) |
 | [dbt-plan](https://github.com/PresentJay/dbt-plan) | Tests that run the documented sample commands | [#385](https://github.com/PresentJay/dbt-plan/pull/385) |
-| [career-ops](https://github.com/career-ops-hq/career-ops) | AI job-search tool: a Lever job post now keeps its other locations and its work model | [#10094](https://github.com/career-ops-hq/career-ops/pull/10094) |
+| [career-ops](https://github.com/career-ops-hq/career-ops) | AI job-search tool: job posts keep their other locations and work model, an interview row with an escaped pipe is no longer lost, and header lines no longer count toward the word minimum for a job description | [#10094](https://github.com/career-ops-hq/career-ops/pull/10094), [#10095](https://github.com/career-ops-hq/career-ops/pull/10095), [#10125](https://github.com/career-ops-hq/career-ops/pull/10125), [#10306](https://github.com/career-ops-hq/career-ops/pull/10306) |
 
 More detail on each one: [merged pull requests](docs/open-source-contributions.md).
 

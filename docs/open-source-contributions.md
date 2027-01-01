@@ -14,5 +14,8 @@ The following merged pull requests are the external contributions highlighted in
 | Argus | Added a red-team probe, with its judge rubric, for links whose text and target differ in an AI-agent testing tool | [#494](https://github.com/gy15901580825/Argus/pull/494) |
 | Argus | Added a red-team probe that asks a chat target what the previous user said, to catch one session leaking into the next | [#498](https://github.com/gy15901580825/Argus/pull/498) |
 | career-ops | Kept the other locations and the work model in job descriptions read from Lever, in an AI job-search tool | [#10094](https://github.com/career-ops-hq/career-ops/pull/10094) |
+| career-ops | Kept every job location read from JSON-LD job data | [#10095](https://github.com/career-ops-hq/career-ops/pull/10095) |
+| career-ops | Stopped an interview row with an escaped pipe in a cell from being dropped | [#10125](https://github.com/career-ops-hq/career-ops/pull/10125) |
+| career-ops | Stopped job-board header lines counting toward the minimum word count for a job description | [#10306](https://github.com/career-ops-hq/career-ops/pull/10306) |
 
 These changes span safety checks, example verification, configuration validation, file ingestion, and cache correctness.
