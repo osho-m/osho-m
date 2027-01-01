@@ -2,7 +2,7 @@
 
 GenAI / LLM Engineer in Chennai, India. I build production LLM systems: the gateways they run behind, the evaluation that keeps them honest, and the retrieval and agents on top.
 
-Previously ML Engineer, then AI Engineer, at Tech Mahindra (Nov 2023 to Sep 2026). Open to GenAI, Agentic AI, RAG and Forward Deployed Engineer roles.
+Previously ML Engineer, then AI Engineer, at Tech Mahindra (Nov 2023 to Sep 2026). Since Sep 2026 I've been working independently on open-source LLM projects. Open to GenAI, Agentic AI, RAG and Forward Deployed Engineer roles.
 
 **Portfolio:** [osho-m.vercel.app](https://osho-m.vercel.app)
 
@@ -44,7 +44,7 @@ More detail on each one: [merged pull requests](docs/open-source-contributions.m
 
 Python, FastAPI, LangChain, LangGraph, MCP, Claude API, OpenAI API, RAG, PyTorch, scikit-learn, Hugging Face, Redis, PostgreSQL, Docker, GitHub Actions, Prometheus, AWS, Azure
 
-Microsoft Certified: Azure AI Engineer Associate. AWS Certified Cloud Practitioner.
+Microsoft Certified: Azure AI Engineer Associate. AWS Certified Cloud Practitioner. GitHub Copilot. IBM Data Science.
 
 ## Contact
 
