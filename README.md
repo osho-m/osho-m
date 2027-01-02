@@ -6,7 +6,7 @@ Previously ML Engineer, then AI Engineer, at Tech Mahindra (Nov 2023 to Sep 2026
 
 [Portfolio](https://osho-m.vercel.app) · [Resume](https://osho-m.vercel.app/Osho_Muralidaran_GenAI_Engineer.pdf) · [Email](mailto:oshomuralidaran@gmail.com) · [LinkedIn](https://www.linkedin.com/in/osho-m/)
 
-![Gateway demo showing a failed primary request served by the fallback model](https://raw.githubusercontent.com/osho-m/self-healing-llm-gateway/main/docs/images/failover-demo.gif)
+<img src="https://raw.githubusercontent.com/osho-m/self-healing-llm-gateway/main/docs/images/failover-demo.gif" width="420" alt="Gateway demo showing a failed primary request served by the fallback model">
 
 ## Selected work
 
