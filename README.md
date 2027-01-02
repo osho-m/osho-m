@@ -12,35 +12,26 @@ Previously ML Engineer, then AI Engineer, at Tech Mahindra (Nov 2023 to Sep 2026
 
 The first three run live, have CI on every change, and document their own limits.
 
-- **[Self-Healing LLM Gateway](https://github.com/osho-m/self-healing-llm-gateway)**<br>Per-team rate limits and dollar budgets in Redis, retries, circuit breakers and failover across three open-source models. 2.5 to 4.7 ms p99 overhead, 120 tests, [live demo](https://huggingface.co/spaces/oshom/self-healing-llm-gateway)
-
-- **[eval-miner](https://github.com/osho-m/eval-miner)**<br>Turns production LLM logs into a labeled, versioned eval dataset; confidence-routed auto-labels, human review queue, regression gate. 336 test cases from 14 simulated nights, 85 tests, [live demo](https://huggingface.co/spaces/oshom/eval-miner)
-
-- **[FinSight AI](https://github.com/osho-m/finsight-ai)**<br>Point-in-time BUY / HOLD / SELL calls from SEC filings, prices, news and cited 10-K passages. 14-year backtest that reports no edge, calibrated confidence, [live demo](https://huggingface.co/spaces/oshom/finsight-ai)
-
-- **[snapout](https://github.com/osho-m/snapout)**<br>One Markdown skill that stops a coding agent from retrying the same fix, for Claude Code, Codex and Antigravity. MIT, [demo](https://github.com/osho-m/snapout#try-the-demo)
-
-- **[AI Knowledge Inbox](https://github.com/osho-m/ai-knowledge-inbox)**<br>Small, production-shaped RAG app: save notes or pages, ask questions, see the retrieved sources. TypeScript, Node
-
+| Project | What it does |
+|---|---|
+| **[Self-Healing LLM Gateway](https://github.com/osho-m/self-healing-llm-gateway)**<br>[live demo](https://huggingface.co/spaces/oshom/self-healing-llm-gateway) | Per-team rate limits and dollar budgets in Redis, retries, circuit breakers and failover across three open-source models. 2.5 to 4.7 ms p99 overhead, 120 tests |
+| **[eval-miner](https://github.com/osho-m/eval-miner)**<br>[live demo](https://huggingface.co/spaces/oshom/eval-miner) | Turns production LLM logs into a labeled, versioned eval dataset; confidence-routed auto-labels, human review queue, regression gate. 336 test cases from 14 simulated nights, 85 tests |
+| **[FinSight AI](https://github.com/osho-m/finsight-ai)**<br>[live demo](https://huggingface.co/spaces/oshom/finsight-ai) | Point-in-time BUY / HOLD / SELL calls from SEC filings, prices, news and cited 10-K passages. 14-year backtest that reports no edge, calibrated confidence |
+| **[snapout](https://github.com/osho-m/snapout)**<br>[demo](https://github.com/osho-m/snapout#try-the-demo) | One Markdown skill that stops a coding agent from retrying the same fix, for Claude Code, Codex and Antigravity. MIT |
+| **[AI Knowledge Inbox](https://github.com/osho-m/ai-knowledge-inbox)** | Small, production-shaped RAG app: save notes or pages, ask questions, see the retrieved sources. TypeScript, Node |
 
 ## Open source
 
-Thirteen pull requests merged in six other people's projects.
+Thirteen pull requests merged in six other people's projects. More detail on each one: [merged pull requests](docs/open-source-contributions.md).
 
-- **[Argus](https://github.com/gy15901580825/Argus)**<br>Two red-team probes for AI agents: a link that shows one address and opens another, and a chat that repeats the previous user's session. [#494](https://github.com/gy15901580825/Argus/pull/494), [#498](https://github.com/gy15901580825/Argus/pull/498)
-
-- **[ai-microcore](https://github.com/Nayjest/ai-microcore)**<br>LLM library: after a JSON-parse retry, a bad reply stayed in the file cache. [#230](https://github.com/Nayjest/ai-microcore/pull/230)
-
-- **[filesonar](https://github.com/yacbln/filesonar)**<br>Local file search with an MCP server: e-mail indexing, a read budget for large mailboxes, config tests. [#26](https://github.com/yacbln/filesonar/pull/26), [#31](https://github.com/yacbln/filesonar/pull/31), [#33](https://github.com/yacbln/filesonar/pull/33), [#34](https://github.com/yacbln/filesonar/pull/34)
-
-- **[loophalt](https://github.com/loophalt/loophalt)**<br>Security scanner: refuse a flag combination that silently wrote an incomplete baseline. [#520](https://github.com/loophalt/loophalt/pull/520)
-
-- **[dbt-plan](https://github.com/PresentJay/dbt-plan)**<br>Tests that run the documented sample commands. [#385](https://github.com/PresentJay/dbt-plan/pull/385)
-
-- **[career-ops](https://github.com/career-ops-hq/career-ops)**<br>AI job-search tool: job posts keep their other locations and work model, an interview row with an escaped pipe is no longer lost, and header lines no longer count toward the word minimum for a job description. [#10094](https://github.com/career-ops-hq/career-ops/pull/10094), [#10095](https://github.com/career-ops-hq/career-ops/pull/10095), [#10125](https://github.com/career-ops-hq/career-ops/pull/10125), [#10306](https://github.com/career-ops-hq/career-ops/pull/10306)
-
-
-More detail on each one: [merged pull requests](docs/open-source-contributions.md).
+| Project | What I changed | Pull requests |
+|---|---|---|
+| **[Argus](https://github.com/gy15901580825/Argus)** | Two red-team probes for AI agents: a link that shows one address and opens another, and a chat that repeats the previous user's session. | [#494](https://github.com/gy15901580825/Argus/pull/494), [#498](https://github.com/gy15901580825/Argus/pull/498) |
+| **[ai-microcore](https://github.com/Nayjest/ai-microcore)** | LLM library: after a JSON-parse retry, a bad reply stayed in the file cache. | [#230](https://github.com/Nayjest/ai-microcore/pull/230) |
+| **[filesonar](https://github.com/yacbln/filesonar)** | Local file search with an MCP server: e-mail indexing, a read budget for large mailboxes, config tests. | [#26](https://github.com/yacbln/filesonar/pull/26), [#31](https://github.com/yacbln/filesonar/pull/31), [#33](https://github.com/yacbln/filesonar/pull/33), [#34](https://github.com/yacbln/filesonar/pull/34) |
+| **[loophalt](https://github.com/loophalt/loophalt)** | Security scanner: refuse a flag combination that silently wrote an incomplete baseline. | [#520](https://github.com/loophalt/loophalt/pull/520) |
+| **[dbt-plan](https://github.com/PresentJay/dbt-plan)** | Tests that run the documented sample commands. | [#385](https://github.com/PresentJay/dbt-plan/pull/385) |
+| **[career-ops](https://github.com/career-ops-hq/career-ops)** | AI job-search tool: job posts keep their other locations and work model, an interview row with an escaped pipe is no longer lost, and header lines no longer count toward the word minimum for a job description. | [#10094](https://github.com/career-ops-hq/career-ops/pull/10094), [#10095](https://github.com/career-ops-hq/career-ops/pull/10095), [#10125](https://github.com/career-ops-hq/career-ops/pull/10125), [#10306](https://github.com/career-ops-hq/career-ops/pull/10306) |
 
 ## At work
 
